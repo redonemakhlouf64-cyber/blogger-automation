@@ -3,6 +3,7 @@ import sys
 import time
 
 from bs4 import BeautifulSoup
+from google.auth.exceptions import RefreshError
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.errors import HttpError
@@ -69,9 +70,18 @@ def main():
     }
 
     # Idempotency without any state file: find the post by its unique label.
-    existing = call(
-        service.posts().list(blogId=blog_id, labels=LABEL, maxResults=10)
-    ).get("items", [])
+    try:
+        existing = call(
+            service.posts().list(blogId=blog_id, labels=LABEL, maxResults=10)
+        ).get("items", [])
+    except RefreshError as e:
+        print(
+            "خطأ: تعذّر الحصول على رمز وصول من Google (invalid_grant).\n"
+            f"التفاصيل: {e}\n"
+            "تحقق من صحة BLOGGER_REFRESH_TOKEN، ومن أن شاشة الموافقة (OAuth consent screen) "
+            "منشورة وليست في وضع Testing — وإلا تنتهي صلاحية الرمز بعد 7 أيام."
+        )
+        sys.exit(1)
     post_id = existing[0]["id"] if existing else None
 
     try:
