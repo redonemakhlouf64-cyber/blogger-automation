@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nova — منصة إدارة المحتوى</title>
+</head>
+<body>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <div class="min-h-screen bg-slate-950 text-slate-100 font-sans" style="font-family:system-ui,-apple-system,'Segoe UI',sans-serif;">
+
+    <!-- Nav -->
+    <header class="mx-auto flex max-w-6xl items-center justify-between px-6 py-6">
+      <div class="flex items-center gap-2">
+        <div class="h-8 w-8 rounded-lg bg-gradient-to-br from-indigo-400 to-fuchsia-500"></div>
+        <span class="text-lg font-bold tracking-tight">Nova</span>
+      </div>
+      <nav class="hidden gap-8 text-sm text-slate-300 md:flex">
+        <a href="#features" class="transition hover:text-white">المزايا</a>
+        <a href="#how" class="transition hover:text-white">كيف يعمل</a>
+        <a href="#cta" class="transition hover:text-white">ابدأ الآن</a>
+      </nav>
+      <a href="#cta" class="rounded-lg bg-white px-4 py-2 text-sm font-semibold text-slate-900 transition hover:bg-slate-200">
+        جرّب مجاناً
+      </a>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative overflow-hidden px-6 pb-24 pt-16 text-center">
+      <div class="pointer-events-none absolute inset-x-0 top-0 h-80 bg-gradient-to-b from-indigo-500/20 to-transparent blur-2xl"></div>
+      <div class="relative mx-auto max-w-3xl">
+        <span class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs text-indigo-200">
+          <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+          نشر تلقائي إلى Blogger
+        </span>
+
+        <h1 class="mt-6 text-4xl font-extrabold leading-tight tracking-tight md:text-6xl">
+          محتواك يُنشر
+          <span class="bg-gradient-to-l from-indigo-400 to-fuchsia-400 bg-clip-text text-transparent">تلقائياً</span>
+          <br>بدون أي مجهود
+        </h1>
+
+        <p class="mx-auto mt-6 max-w-xl text-base leading-relaxed text-slate-400 md:text-lg">
+          اكتب صفحتك بصيغة HTML، ادفع التغييرات إلى المستودع، ودع خط الأنابيب يتولّى
+          إنشاء المنشور وتحديثه على مدونتك — في ثوانٍ.
+        </p>
+
+        <div class="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
+          <a href="#cta" class="w-full rounded-xl bg-indigo-500 px-8 py-3 font-semibold text-white shadow-lg shadow-indigo-500/25 transition hover:bg-indigo-400 sm:w-auto">
+            ابدأ النشر الآن
+          </a>
+          <a href="#features" class="w-full rounded-xl border border-white/15 px-8 py-3 font-semibold text-slate-200 transition hover:bg-white/5 sm:w-auto">
+            تعرّف على المزايا
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="mx-auto max-w-6xl px-6 pb-24">
+      <div class="grid gap-6 md:grid-cols-3">
+        <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-8 transition hover:border-indigo-400/40 hover:bg-white/[0.05]">
+          <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-indigo-500/15 text-indigo-300">
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3 class="mt-5 text-lg font-bold">نشر فوري</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-400">
+            كل دفعة إلى الفرع الرئيسي تُطلق خط الأنابيب وتحدّث المنشور مباشرة.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-8 transition hover:border-indigo-400/40 hover:bg-white/[0.05]">
+          <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-fuchsia-500/15 text-fuchsia-300">
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+          </div>
+          <h3 class="mt-5 text-lg font-bold">بدون تكرار</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-400">
+            يُحدَّث المنشور نفسه في كل مرة عبر تعريف ثابت، فلا نسخ مكررة على المدونة.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-8 transition hover:border-indigo-400/40 hover:bg-white/[0.05]">
+          <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-300">
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="mt-5 text-lg font-bold">موثوق</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-400">
+            إعادة محاولة تلقائية عند أخطاء الشبكة المؤقتة، وسجلات واضحة لكل تشغيل.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="cta" class="mx-auto max-w-4xl px-6 pb-24">
+      <div class="rounded-3xl border border-white/10 bg-gradient-to-br from-indigo-500/15 via-slate-900 to-fuchsia-500/10 p-10 text-center">
+        <h2 class="text-2xl font-extrabold md:text-3xl">جاهز لنشر صفحتك الأولى؟</h2>
+        <p class="mx-auto mt-3 max-w-md text-sm text-slate-400">
+          أضف ملف HTML، وادفع التغييرات، وشاهد صفحتك تظهر على Blogger.
+        </p>
+        <a href="#" class="mt-8 inline-block rounded-xl bg-white px-8 py-3 font-semibold text-slate-900 transition hover:bg-slate-200">
+          ابدأ الآن
+        </a>
+      </div>
+    </section>
+
+    <footer class="border-t border-white/10 px-6 py-8 text-center text-sm text-slate-500">
+      © 2026 Nova. جميع الحقوق محفوظة.
+    </footer>
+  </div>
+</body>
+</html>
